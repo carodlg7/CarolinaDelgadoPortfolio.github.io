@@ -1,1 +1,0 @@
-# CarolinaDelgadoPortfolio.github.io
